@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<title>Anna Sychla, portfolio</title>
+<meta name="claude:search" content="Portfolio Anny Sychli, social media i produkcja wideo. Bordowy panel z nazwiskiem i czarno-białe zdjęcia, białe i bordowe belki ze zdjęciami. Części: o mnie, moje media ze strategią, marki na własną rękę z filmami, praca w agencjach, kontakt. Video portfolio, social media portfolio.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Manrope:wght@300;400;600;700&family=Poppins:wght@300&display=swap">
+<style>
+:root{color-scheme:light;--bg:#EEEBE1;--ink:#4A060B;--soft:#6e3b3b;--pink:#fff;--red:#820807;--deep:#4A060B;--line:#b08f87}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ol{margin:0;padding:0}
+h1,h2,h3{font-family:"Cyrillic Bodoni","Bodoni Moda",serif;font-weight:400;font-variation-settings:"opsz" 26;letter-spacing:-.012em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(36px,60.16px,52px)}h2{font-size:clamp(30px,51.2px,46px)}h3{font-size:23px}
+a{color:inherit}.band,nav,footer{padding-inline:max(16px,calc(640px - 620px),51.2px)}
+.band{padding-block:clamp(44px,76.8px,88px)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--red);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#5f0506}
+.lead{font-size:20px;line-height:1.45;max-width:34em;margin-top:14px}
+/* pole do uzupełnienia: usuń klasę "s", gdy wpiszesz treść */
+.s{border:1.5px dashed var(--line);border-radius:8px;padding:8px 12px;color:var(--soft);display:block}
+
+header{background:var(--pink);position:relative;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;padding-block:12px;position:relative;z-index:2}
+nav b{font:400 24px "Bodoni Moda",serif;font-variation-settings:"opsz" 20;margin-right:auto}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:24px;padding-block:8px 0}
+.hero>div:first-child{position:relative;z-index:2;padding-bottom:48px}
+.hero .btn{margin-top:26px}
+.stage{position:relative;height:640px;display:grid;place-items:center}
+.flower{position:absolute;width:980px;left:50%;top:50%;transform:translate(-50%,-50%)}
+.phone{position:relative;width:286px;background:#000;border-radius:40px;padding:10px;box-shadow:18px 22px 0 #00000040}
+.scr{background:#fff;color:#1d0204;border-radius:31px;overflow:hidden;font-size:13px}
+.who{display:flex;align-items:center;gap:9px;padding:16px 14px 10px;font-weight:700;line-height:1.2}
+.who svg{width:32px;height:32px;flex:none}.who small{display:block;font-weight:400;font-size:13px}
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.car>div{flex:0 0 100%;scroll-snap-align:start;height:332px;padding:22px 20px;display:flex;flex-direction:column;justify-content:space-between;font:400 28px/1.08 "Bodoni Moda",serif;font-variation-settings:"opsz" 20}
+.car small{font:500 14px/1.35 Manrope,sans-serif}
+.car ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:23px}.car li{background:#fff;border-radius:99px;padding:7px 16px}
+.car .n{font-size:66px;line-height:1}
+.ctl{display:flex;align-items:center;justify-content:space-between;padding:4px 8px}
+.ctl button{width:44px;height:44px;border:0;background:none;color:inherit;font-size:22px;cursor:pointer;border-radius:50%}.ctl button:hover{background:#EEEBE1}
+.dots{display:flex;gap:6px}.dots i{width:7px;height:7px;border-radius:50%;background:#cbbdb0}.dots i.on{background:var(--red)}
+.cap{padding:0 16px 20px;line-height:1.4}
+
+.head{max-width:46em;margin-bottom:34px}.head p{margin-top:10px;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.cards article{display:flex;flex-direction:column;gap:12px}
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;border-radius:14px;overflow:hidden}.feed svg{display:block;width:100%}
+dt{font-weight:700;margin-bottom:4px}dl{display:grid;gap:14px}
+.proud{background:var(--red);color:#fff}
+.proud .s,.idea .s,.end .s{color:#fff;border-color:#ffffffa0}
+.proud .head p{color:#fff}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:36px}
+.nums b{display:block;font:400 clamp(38px,76.8px,72px)/1 "Bodoni Moda",serif;font-variation-settings:"opsz" 20;border:2px dashed #ffffffa0;border-radius:14px;padding:22px;margin-bottom:10px}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.radar{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px 80px;align-items:center}
+.radar svg{width:100%;max-width:470px;display:block;margin:auto}
+.radar dl{margin-top:24px}
+.idea{background:var(--pink)}
+.idea .head{max-width:40em}.idea .head p{color:inherit}
+.weeks{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:0 0 40px}
+.weeks li{background:var(--red);color:#fff;padding:20px}.weeks li:nth-child(2){background:#6d070a}.weeks li:nth-child(3){background:#5b070b}.weeks li:nth-child(4){background:#4A060B}
+.weeks li:first-child{border-radius:16px 0 0 16px}.weeks li:last-child{border-radius:0 16px 16px 0}
+.weeks h3{margin-bottom:8px}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.why h3{margin-bottom:8px}
+.src{font-size:15px;margin-top:32px}
+.end,footer{background:var(--deep);color:#fff}
+.end{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 80px}
+.end p{margin-top:12px}.end div div{display:grid;grid-template-columns:6em minmax(0,1fr);align-items:center;gap:12px}.end dt{margin:0}
+footer{padding-block:0 28px;font-size:15px}
+
+
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+.flower{left:60%;width:880px}.stage{padding-left:80px}.hero h1,.hero .lead{max-width:12.5em}.hero .lead{max-width:25em}
+.fan{position:relative;display:flex;align-items:center;justify-content:center}
+.fan img{width:200px;aspect-ratio:9/17;object-fit:cover;border:8px solid #000;border-radius:30px;box-shadow:12px 16px 0 #00000040;margin:0 -26px;transform:rotate(-7deg)}
+.fan img:nth-child(2){width:250px;position:relative;z-index:1;transform:none}.fan img:nth-child(3){transform:rotate(7deg)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.filters button{font:inherit;min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:none;color:inherit;cursor:pointer}
+.filters button:hover{background:var(--pink)}.filters [aria-pressed=true]{background:var(--ink)!important;color:var(--bg);border-color:var(--ink)}
+#vids h3{margin:36px 0 16px;font-size:26px}#vids h3:first-child{margin-top:0}
+.row{display:flex;flex-wrap:wrap;gap:24px}figure{margin:0;width:210px}figure.wide{width:min(400px,100%)}
+figure video,.new{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px}.wide video{aspect-ratio:16/9}
+.new{display:grid;place-items:center;text-align:center;background:var(--pink);color:var(--ink)}
+figcaption{margin-top:12px;line-height:1.35;color:var(--soft)}figcaption b{display:block;color:var(--ink);font-size:18px}
+.brands{background:var(--red);color:#fff}.brands p{margin-top:24px;display:flex;flex-wrap:wrap;gap:6px 32px;font:400 clamp(23px,37.12px,36px)/1.25 "Bodoni Moda",serif;font-variation-settings:"opsz" 20}
+.prof article{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px 64px;align-items:center}.six img{width:100%;display:block}.t{margin:12px 0 22px}
+.proud{background:var(--deep)}
+.ideatop{display:grid;grid-template-columns:minmax(0,1fr) 286px;gap:40px 80px;align-items:center;margin-bottom:48px}.ideatop .head{margin:0}
+.end{align-items:end;padding:0 max(16px,calc(640px - 620px),51.2px)}.end>div{padding-block:clamp(44px,76.8px,88px);align-self:center}.end dl{margin-top:28px}.end>img{width:100%;max-width:462px;display:block;justify-self:end}
+footer{padding-top:28px;background:#1d0204}
+
+
+
+header{background:var(--deep);color:var(--bg)}header .btn{background:var(--bg);color:var(--ink)}header .btn:hover{background:#fff}
+nav b{display:flex;align-items:center;gap:10px}nav b svg{width:22px}
+.hero h1{font-size:clamp(58px,97.28px,108px);line-height:.98;max-width:none!important}.stage{height:auto!important;padding:0!important;align-self:end}.stage svg{display:block;width:100%}
+.boards{background:#000;border-radius:14px;overflow:hidden}.boards img{display:block;width:100%}
+video{background:#000}.idea{background:#fff}
+.ideatop .phone{box-shadow:none}.nums b{font-variation-settings:"opsz" 18}
+:focus-visible{outline-color:#820807}header :focus-visible,.end :focus-visible{outline-color:#fff}
+
+.me{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px clamp(32px,76.8px,88px);align-items:center}.me img{width:100%;display:block;border-radius:18px}.me .lead{margin:18px 0 28px}
+.me dl div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;align-items:center}.me dt{margin:0}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.jobs article{background:#fff;border-radius:18px;padding:clamp(20px,38.4px,36px)}.jobs h3,.swps h3{font-size:30px;margin-bottom:20px}
+.swps{margin-top:24px;background:#fff;border-radius:18px;padding:clamp(20px,38.4px,36px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px}.swps .row{gap:16px}.swps figure{width:calc(25% - 12px)}
+.set h3{font-size:30px;margin:48px 0 18px}.set h3:first-of-type{margin-top:0}
+.top3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:36px}.top3 figure{width:auto}.top3 .new{background:#ffffff14;color:#fff}.top3 b{font:400 clamp(30px,58.88px,60px)/1 "Bodoni Moda",serif;font-variation-settings:"opsz" 18;color:#fff}.top3 figcaption{color:#fff}
+#az{grid-template-columns:repeat(3,minmax(0,1fr))}
+
+
+
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:clamp(36px,64px,64px);padding-top:32px;border-top:1px solid var(--line)}.edu h3{font-size:28px;margin-bottom:14px}.edu p{margin-bottom:10px;font-size:16px}
+.brands .lead4{font-size:clamp(36px,71.68px,72px);line-height:1.08}.brands #brands{font-size:clamp(19px,25.6px,25px);margin-top:28px;padding-top:26px;border-top:1px solid #ffffff66}
+.jobs ul{margin:0;padding-left:1.1em}.more{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;font-size:16px}.more b{display:block;font-size:18px}
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 40px;align-items:center}.book p+p{margin-top:12px}.book .row{flex-wrap:nowrap}.book figure{width:50%!important}
+
+
+nav{background:var(--ink);padding-block:6px}nav a{font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+header{background:#1b1c1b}
+.set1{position:relative;display:grid;min-height:min(592px,720px);align-items:center}
+.set1 img{position:absolute;right:0;top:0;width:72%;height:100%;object-fit:cover;object-position:50% 30%;mask-image:linear-gradient(90deg,transparent,#000 32%)}
+.set1>div{position:relative;padding:56px max(16px,calc(640px - 620px),51.2px)}.set1 h1{font-size:clamp(58px,97.28px,108px);line-height:.98}.set1 .lead{max-width:21em}.set1 .btn{margin-top:26px}
+.under{background:#1b1c1b;color:#EEEBE1;border-top:1px solid #ffffff2e;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;padding:20px max(16px,calc(640px - 620px),51.2px);font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+.bar{padding:clamp(18px,28.16px,28px) max(16px,calc(640px - 620px),51.2px);scroll-margin-top:0}.bar h2{font-size:clamp(28px,43.52px,44px)}
+.bar.w{background:#fff;color:var(--ink)}.bar.k{background:var(--ink);color:#fff}
+.band{padding-block:clamp(36px,58.88px,68px)}
+.por{width:auto;border-radius:0;overflow:hidden;background:#070506}.por img{border-radius:0!important}.por figcaption,.row figcaption{margin:0;padding:14px 16px;color:#ffffffd9;font-size:15px}.por figcaption{background:#070506}.por figcaption b,.row figcaption b{color:#fff}
+.row figure{display:flex;flex-direction:column;border-radius:6px;overflow:hidden}.row figure video{border-radius:0}.row figcaption{flex:1}.new{border-radius:6px}
+.me .lead{margin-top:0}.jobs article,.swps,.boards{border-radius:6px}
+.brands{background:var(--bg);color:var(--ink)}.brands p{margin-top:0}.brands #brands{border-color:var(--line)}
+.proud .head{margin-bottom:26px}.proud .head p{margin:0;font-size:20px}
+.end{background:#fff;color:var(--ink)}.end dl{margin-top:0}.end svg{filter:drop-shadow(0 18px 22px #1d020455)}footer{background:var(--ink)}
+
+
+
+.jobs article,.swps,.edu>div,.tiles>div,.top3 article{background:#fff;border-radius:14px;box-shadow:0 1px 2px #4a060b14,0 10px 26px #4a060b14}
+small{display:block;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(28px,51.2px,48px)}.tiles>div{padding:20px 22px;font-size:16px;line-height:1.4}
+.tiles b{display:block;font:400 clamp(32px,46.08px,46px)/1.1 "Bodoni Moda",serif;font-variation-settings:"opsz" 20;margin:10px 0 6px}.tiles>:first-child{background:var(--ink);color:#fff}.tiles>:first-child small{color:#fff}
+.edu{margin-top:16px;padding-top:0;border:0;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}.edu>div{padding:24px 22px 16px}
+.row figure,.por{border-radius:14px;box-shadow:0 10px 26px #4a060b26}.new,.boards{border-radius:14px}
+.duo{display:grid;grid-template-columns:3fr 2fr;gap:0 24px}.duo .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.duo>:last-child .row{grid-template-columns:repeat(2,minmax(0,1fr))}.duo figure{width:auto!important}.set .duo h3:first-of-type{margin-top:48px}
+.set .row>.new,.set figure>.new{background:#f6f3ec}
+.top3 article{padding:18px;color:var(--ink)}.top3 .no{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}.top3 .no i{font:italic 400 34px/1 "Bodoni Moda",serif;font-variation-settings:"opsz" 18;color:var(--red)}
+.top3 .new{aspect-ratio:4/5;background:var(--ink);color:#fff;border-color:#ffffff80}.top3 dl{gap:0;margin-top:12px}.top3 dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 10px;padding:8px 0;border-top:1px solid #4a060b22;font-size:15px}.top3 dt{margin:0}.top3 dd{color:var(--soft)}
+
+
+.work{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}.work .new{background:#f6f3ec;font-size:15px}.work{grid-template-columns:repeat(4,minmax(0,1fr))}.work .new{padding:6px;font-size:14px}
+.work figure{width:auto}.work figcaption{font-size:13px;margin-top:8px}.work figcaption b{font-size:15px}
+.ph{font-size:30px;margin:clamp(40px,64px,64px) 0 26px}.path{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 0;font-size:15px;line-height:1.4}
+.path{margin:0;padding:0}.path li{position:relative;border-top:1px solid var(--line);padding:20px 24px 0 0}.path li:before{content:"";position:absolute;top:-6px;left:0;width:11px;height:11px;background:var(--red);transform:rotate(45deg) scale(.8)}
+.path small{letter-spacing:.04em;font-weight:600;font-size:15px;text-transform:none}.path b{display:block;font-size:18px;margin:4px 0 2px}.path .s{margin-top:8px}
+
+.own{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 32px;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:36px}.own h2{font-style:italic;font-size:clamp(34px,53.76px,54px);color:var(--red)}.own p{color:var(--soft)}.set h3{font-size:27px}
+.ag{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.ag>*{display:flex;flex-direction:column;background:#fff;border-radius:14px;box-shadow:0 1px 2px #4a060b14,0 10px 26px #4a060b14;padding:24px 22px;text-decoration:none}.ag b{font:400 27px/1.15 "Bodoni Moda",serif;font-variation-settings:"opsz" 20;margin:10px 0 8px}.ag i{font-style:normal;font-weight:700;text-decoration:underline;text-underline-offset:4px;margin-top:auto;padding-top:16px}.ag a:hover{background:var(--ink);color:#fff}.ag a:hover small{color:#fff}
+
+.wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 28px;align-items:center;justify-items:center}.wall img{max-width:100%;height:auto;display:block}.brands .soon{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px 32px;align-items:center;background:#fff;border-radius:14px;box-shadow:0 1px 2px #4a060b14,0 10px 26px #4a060b14;padding:24px 28px;margin-top:52px}.brands .soon p{display:block;font:400 16px/1.4 Manrope,sans-serif}.soon b{display:block;font:400 26px/1.15 "Bodoni Moda",serif;font-variation-settings:"opsz" 20}.soon p:first-child b{font-size:32px;margin-top:6px}.via{margin-top:clamp(48px,76.8px,80px)}.themes>div{display:grid;grid-template-columns:240px minmax(0,1fr);gap:20px 32px;padding:34px 0;border-top:1px solid #4a060b26}.themes>div:first-child{border-top:0;padding-top:0}.themes>div:last-child{padding-bottom:0}.themes h3{font-size:27px;line-height:1.15}.themes .wall{justify-items:start}.themes h3 img{display:block;height:auto;margin-bottom:14px}.themes .wall b{font:400 23px/1.15 "Bodoni Moda",serif;font-variation-settings:"opsz" 20}
+.kit{margin:clamp(36px,64px,64px) 0 16px}.kit h3{font-size:34px;margin-bottom:20px}.kit ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}.kit li{grid-column:span 3;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px #4a060b14,0 10px 26px #4a060b14;padding:12px 12px 18px}.kit .s{aspect-ratio:4/3;display:grid;place-items:center;background:#f6f3ec;margin-bottom:14px}.kit b{display:block;font-size:18px}.kit li>:not(.s){padding:0 6px}
+.pz dl{align-content:center;padding-left:16px}.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}.reels .new{border-radius:14px;background:#f6f3ec}
+nav{justify-content:space-between}
+.ag button{font:inherit;color:inherit;text-align:left;border:0;cursor:pointer}.ag button:hover{background:var(--ink);color:#fff}.ag button:hover small{color:#fff}
+.hk{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,3fr);gap:40px;align-items:center}.hk .new,.hk .shot{border-radius:14px;background:#f6f3ec;color:var(--soft);border-color:var(--line)}.hk .shot{aspect-ratio:9/16;display:grid;place-items:center;text-align:center}.hk dl{margin-top:24px}.hk .nums{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#client{width:1280px;height:800px;max-width:none;max-height:none;margin:0;border:0;padding:0;background:var(--cream,#eeebe1);color:var(--ink);overflow:auto}#client .in{max-width:1180px;margin:0 auto;padding:28px 24px 72px}#client .back{font:700 16px Manrope,sans-serif;color:inherit;background:none;border:0;padding:12px 0;cursor:pointer;text-decoration:underline;text-underline-offset:4px}#client h2{font-size:clamp(40px,76.8px,76px);line-height:1.05;margin:26px 0 12px;color:var(--red)}#client .in>p{margin-bottom:36px}#client .films{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}#client figure{width:auto}#client .new{border-radius:14px;background:#fff}#client video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;display:block}#client figcaption{margin-top:10px}#client figcaption b{display:block}body:has(#client[open]){overflow:hidden}
+.kit .soft{margin-top:40px}.kit .apps{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;background:#fff;border-radius:14px;box-shadow:0 1px 2px #4a060b14,0 10px 26px #4a060b14;padding:10px 28px}.kit .apps li,.kit .apps li:nth-child(n+5),.kit .apps li:last-child{grid-column:auto;background:none;box-shadow:none;border-radius:0;padding:20px 0}.kit .apps li:nth-child(n+5){border-top:1px solid #4a060b26}.kit .apps li>:not(.s){padding:0}.kit .apps b{font:400 27px/1.15 "Bodoni Moda",serif;font-variation-settings:"opsz" 20;margin-bottom:4px}
+.lg{display:flex;flex-direction:column;align-items:flex-start;gap:12px;max-width:100%}.lg span{display:flex;align-items:center;height:66px}.lg small{font:400 15px/1.3 Manrope,sans-serif;letter-spacing:0;text-transform:none;color:var(--soft)}
+.sub{font-size:34px;margin:clamp(44px,64px,68px) 0 24px}.bar{scroll-margin-top:0}
+.ace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px;align-items:center}.ace p+p{margin-top:16px}.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 20px}.steps li{counter-increment:s;border-top:1px solid var(--line);padding-top:12px;font:400 25px/1.2 "Bodoni Moda",serif;font-variation-settings:"opsz" 20}.steps li:before{content:counter(s);display:block;font:700 14px Manrope,sans-serif;color:var(--red);margin-bottom:4px}
+.mix{display:flex;gap:4px;border-radius:14px;overflow:hidden}.mix div{background:var(--ink);color:#fff;padding:22px 20px;min-width:0;line-height:1.3}.mix div+div{background:var(--red)}.mix div+div+div{background:#fff;color:var(--ink)}.mix b{display:block;font:400 42px/1.1 "Bodoni Moda",serif}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;margin-top:28px}.rules b{display:block;font-size:18px;margin-bottom:2px}
+.ideas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.ideas div{background:#fff;border-radius:14px;box-shadow:0 1px 2px #4a060b14,0 10px 26px #4a060b14;padding:22px 20px}.ideas b{display:block;font:400 25px/1.18 "Bodoni Moda",serif;font-variation-settings:"opsz" 20;margin:10px 0 10px}
+.proud .own h2,.proud .own p{color:#fff}.mix b,.ideas b{font-variation-settings:"opsz" 11}
+.end{background:none}
+
+.steps li:last-child:nth-child(3n+1){grid-column:1/-1}
+.apps.p3{grid-template-columns:repeat(3,minmax(0,1fr))}.apps.p5{grid-template-columns:repeat(5,minmax(0,1fr))}.kit .apps.p5 li{border-top:0}
+
+
+.jobs{grid-template-columns:minmax(0,1fr);gap:32px}.jt{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:24px 56px}.jobs h3{margin-bottom:10px}.jt p+p{margin-top:12px}.jobs h4{font:400 26px/1.15 "Bodoni Moda",serif;font-variation-settings:"opsz" 20;margin:36px 0 18px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 16px}.gal figure{width:auto}.gal .new{background:#f6f3ec;font-size:15px}.gal figcaption{font-size:15px;margin-top:10px}.gal figcaption b{font-size:17px}
+.jobs .ag>*{background:var(--bg);box-shadow:none;padding:20px}.jobs .ag small{display:none}.jobs .ag b{margin-top:0;font-size:24px}.jobs .ag button:hover{background:var(--ink)}
+
+.gal.gr .new{aspect-ratio:4/5}.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.g2 .gal{grid-template-columns:1fr 1fr}
+
+.mm{margin:32px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:18px}
+.cls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 16px}.cl b{display:block;font:400 26px/1.15 "Bodoni Moda",serif;font-variation-settings:"opsz" 20}.cl small{margin:6px 0 8px}.cl p{margin:0}.cl>div+div{margin-top:14px}.cl figcaption{margin-top:8px}
+.c4{grid-column:span 4}.c3{grid-column:span 3}.c2{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}.c3 .gal{grid-template-columns:repeat(3,minmax(0,1fr))}.c1 .gal,.c2 .gal{grid-template-columns:minmax(0,1fr)}.c2>div+div{margin-top:0}
+
+
+/* === Styl premium: bordo, czerń, biel, czarno-białe zdjęcia === */
+:root{--bg:#fff;--red:#4A060B;--line:#4a060b40;--soft:#5b4a49;--tint:#f3f1ef}
+body{font-weight:400}h1,h2,h3{letter-spacing:-.005em}
+nav{background:#fff;color:var(--ink);padding-block:10px}nav a{font-weight:400;font-size:14px;letter-spacing:.02em;text-transform:none}header :focus-visible{outline-color:var(--ink)}
+header{background:#fff}
+.set1{grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(672px,820px);align-items:stretch}
+.set1 img{position:static;grid-column:2;grid-row:1;width:100%;height:100%;min-height:0;object-position:34% 40%;mask-image:none;filter:grayscale(1) contrast(1.08)}
+.set1{height:min(672px,820px)}.set1>div{grid-column:1;grid-row:1;background:var(--ink);color:#EEEBE1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:56px clamp(40px,58.88px,76px)}
+.set1>div:before{content:"";position:absolute;inset:clamp(12px,20.48px,24px);border:1px solid #eeebe199;pointer-events:none}
+.set1 h1{font-size:clamp(56px,102.4px,122px);line-height:.86}.set1 h1 i{padding-left:.42em}.set1 .lead{margin-top:36px;font-weight:300;font-size:19px}
+header .btn,.btn{position:relative;border-radius:0;background:none;color:#EEEBE1;border:1px solid #eeebe1;font-weight:400}header .btn:hover{background:#EEEBE1;color:var(--ink)}header .btn:focus-visible{outline-color:#fff}
+.under{background:#fff;color:var(--ink);border:0;font-weight:300;font-size:16px;letter-spacing:.02em;text-transform:none}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;padding-block:0;padding-right:0;min-height:clamp(260px,409.6px,440px);gap:clamp(20px,51.2px,64px);background-repeat:no-repeat}
+.bar h2{font-size:clamp(36px,57.6px,64px);line-height:1}.bar h2 i{display:block}
+.bar:after{content:"";align-self:stretch;background:var(--f) var(--p,50% 50%)/cover}
+#media{--f:url(img/tlo-czapka.jpg);--p:50% 42%}#wlasne{--f:url(img/tlo-pocket.jpg);--p:50% 34%}#kontakt{--f:url(img/tlo-ruch2.jpg);--p:50% 60%}
+.band{padding-block:clamp(56px,96px,112px)}
+.own{border:0;padding:0;margin-bottom:clamp(30px,51.2px,52px)}.own h2{font-style:normal;color:var(--ink);font-size:clamp(36px,61.44px,66px)}
+.sub{font-size:clamp(28px,38.4px,40px)}
+.por,.row figure,.jobs article,.swps,.edu>div,.tiles>div,.top3 article,.kit li,.kit .apps,.brands .soon,.ag>*,.boards,.new,.mix,.reels .new,.hk .new,.hk .shot{border-radius:0;box-shadow:none}
+.por img,.row video{filter:grayscale(1) contrast(1.05)}.row video.gra,.row figure:hover video{filter:none}
+.row figure,.row figcaption{background:#0c0b0b!important}.por,.por figcaption{background:#0c0b0b}.row figcaption,.por figcaption{font-weight:300}.row figcaption b,.por figcaption b{font:400 22px/1.2 "Bodoni Moda",serif;font-variation-settings:"opsz" 20}
+small{font-weight:400;font-size:15px;letter-spacing:0;text-transform:none;color:var(--soft)}
+.tiles{gap:0}.tiles>div{background:var(--tint);padding:clamp(24px,38.4px,44px) clamp(20px,33.28px,36px)}.tiles>:last-child{background:#0c0b0b;color:#fff}.tiles>:last-child small{color:#ffffffc0}.tiles b{font-size:clamp(38px,58.88px,64px)}
+.path li:before{transform:rotate(45deg) scale(.6)}
+.edu{gap:0}.edu>div{background:var(--tint);padding:clamp(24px,38.4px,44px)}.edu>div+div{background:var(--ink);color:#EEEBE1}
+.kit ul{gap:0 24px}.kit li{padding:0 0 28px;background:none}.kit li>:not(.s){padding:0}.kit .apps{padding:0;background:none}.kit .apps li{border-top:1px solid var(--line)!important}
+.s{border:1px dashed #4a060b59;border-radius:0}.kit .s,.reels .new,.gal .new,.work .new,.hk .new,.hk .shot,.set .row>.new,.set figure>.new{background:var(--tint)}
+.row figure:has(>.new){background:none!important}
+.steps li:before{font-weight:400}
+.mix{gap:0}.mix div{padding:clamp(24px,38.4px,44px) 20px}.mix div+div{background:#0c0b0b}.mix div+div+div{background:#c9c4c2}.mix b{font-size:clamp(38px,58.88px,64px)}
+.hook{background:var(--tint)!important}.hook .s{background:#fff!important}
+.themes>div{border-color:var(--line)}.brands .soon{background:var(--ink);color:#EEEBE1;padding:clamp(24px,38.4px,44px)}.brands .soon small{color:#EEEBE1}
+#materialy{background:var(--tint)!important}#materialy .s{background:#fff}
+.jobs{gap:clamp(48px,76.8px,88px)}.jobs article{padding:clamp(28px,38.4px,44px) 0 0;border-top:1px solid var(--ink)}.jobs h3{font-size:clamp(32px,46.08px,48px)}
+.gal{gap:24px 8px}
+.proud{background:linear-gradient(#0c0b0bd9,#0c0b0bd9),url(img/tlo-stolik.jpg) 50% 60%/cover}.top3{gap:8px}.top3 article{background:#fff;padding:20px}.proud .s{border-color:#ffffff80}
+.end{padding-block:clamp(48px,76.8px,88px);grid-template-columns:minmax(0,1fr)}.end>div{padding:0}.end>svg{display:none}.end dl{grid-template-columns:repeat(4,auto);justify-content:space-between;gap:28px}.end div div{display:block}.end dt{font-weight:300;font-size:16px}.end dd{font:400 clamp(21px,25.6px,27px)/1.3 "Bodoni Moda",serif;font-variation-settings:"opsz" 20}.end dd a{text-decoration-thickness:1px;text-underline-offset:5px}.end :focus-visible{outline-color:var(--ink)}
+footer{background:var(--ink);font-weight:300}
+
+
+
+/* nagłówek: pasek z nazwiskiem nad zdjęciem, zdjęcie w całości na pełną szerokość */
+.set1{display:block;height:auto;min-height:0}.set1 img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:fill}
+.set1{display:flex;flex-direction:column}.set1>div{order:-1;margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px clamp(24px,51.2px,64px);align-items:center;padding:clamp(48px,64px,76px) max(16px,calc(640px - 620px),51.2px)}
+.set1 h1{grid-row:1/3;font-size:clamp(64px,115.2px,132px)}.set1 .lead{margin:0;align-self:end}.set1 .btn{margin:0;justify-self:start;align-self:start}
+header .btn{background:#fff;color:var(--ink);border-color:#fff;font-weight:600}header .btn:hover{background:#EEEBE1}
+
+/* portret obok nagłówka „O mnie” */
+.me{grid-template-rows:auto 1fr;row-gap:clamp(24px,38.4px,44px);align-items:start}.me>figure{grid-column:1;grid-row:1/3}.me>h2{grid-column:2;font-size:clamp(36px,57.6px,64px);line-height:1}.me>h2 i{display:block}.me>div{grid-column:2}
+
+/* menu: bordowe prostokąty, białe napisy, biała belka */
+
+nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;gap:8px;padding-block:14px}nav a{justify-content:center;text-align:center;background:var(--ink);color:#fff;padding:8px 10px;font-size:15px;line-height:1.2}nav a:hover{background:#6b0b12;text-decoration:none}
+
+/* belka z nazwiskiem pod zdjęciem */
+.set1>div{order:0;grid-template-columns:auto minmax(0,1fr) auto;gap:20px clamp(28px,57.6px,72px);padding-block:clamp(26px,35.84px,40px)}.set1>div:before{display:none}
+.set1 h1{grid-row:auto;font-size:clamp(42px,58.88px,68px);line-height:1;white-space:nowrap}.set1 h1 br{display:none}.set1 h1 i{padding-left:.2em}.set1 .lead{align-self:center;font-size:18px;max-width:27em}.set1 .btn{align-self:center;justify-self:end;white-space:nowrap}
+
+
+.por img{filter:none} /* portret w kolorze */
+.mix div+div+div{background:#EEEBE1;color:var(--ink)}
+.brands .soon{border-radius:16px;box-shadow:0 10px 28px #1d020433}
+.set h3{font:600 24px/1.25 Manrope,sans-serif;letter-spacing:-.01em}
+/* rolki w jednym rzędzie, podpisy tej samej wysokości */
+.duo{display:block;margin-top:48px}.duo .row,.duo>:last-child.row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.duo figure{container-type:inline-size}.duo .row figcaption{padding:14px 10px}.duo .row figcaption b{font:600 16px/1.3 Manrope,sans-serif;letter-spacing:-.02em}.kat{display:block}
+.duo .new{aspect-ratio:9/16;border-bottom:0!important}.duo figure:has(>.new) figcaption{background:#0c0b0b!important}
+.duo .row figcaption b{font-size:clamp(12px,6.7cqw,16px);line-height:22px;white-space:nowrap}.duo .row figcaption{font-size:clamp(12px,6.7cqw,15px);line-height:21px}
+
+/* native speaker obok książki */
+.para{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;margin-top:56px}.para h3{margin-top:0!important}
+.para .pz{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:20px;align-items:start}.para .pz figure{width:auto}.para .pz dl{grid-column:auto;padding:0;align-content:start}
+.para .book{grid-template-columns:minmax(0,1fr);gap:20px}.para .book .row{order:-1;gap:16px}
+.para{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px}
+/* menu: mniejsze prostokąty, znikają po najechaniu (pole kliknięcia zostaje 44px) */
+nav{padding-block:8px}nav a{min-height:44px;padding:4px 18px;font-size:14px;border-block:6px solid transparent;background-clip:padding-box;transition:background-color .2s,color .2s}
+nav{display:flex;justify-content:center;gap:10px}
+
+@media(hover:hover){nav a:hover{background-color:transparent;color:var(--ink)}}
+@media(prefers-reduced-motion:reduce){nav a{transition:none}}
+/* nazwisko na zdjęciu, belka z zaokrąglonymi rogami */
+.set1 .foto{position:relative;width:100%;margin:0}.set1 .foto img{display:block;width:100%}
+.set1 .foto:after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(#0000,#000000b3);pointer-events:none}
+.set1 .foto h1{position:absolute;z-index:1;left:max(16px,calc(640px - 620px),51.2px);bottom:clamp(14px,38.4px,44px);color:#fff;font:300 clamp(36px,81.92px,104px)/1 Manrope,sans-serif;letter-spacing:-.035em}.set1 .foto h1 i{font-style:normal;font-weight:300;padding:0}
+.set1>div{margin:16px max(16px,calc(640px - 620px),51.2px) 0;padding:32px 40px;border-radius:20px;grid-template-columns:minmax(0,1fr) auto}
+
+.me figure{border-radius:20px;overflow:hidden}.me figure img{border-radius:0}
+.para{margin-bottom:56px}
+/* kreatywne posty: same grafiki na całą szerokość */
+.prof article{grid-template-columns:minmax(0,1fr)}.boards{display:grid;align-items:center}
+.boards{grid-template-columns:1fr 1fr}.boards img:last-child{grid-column:1/-1;width:min(100%,900px);margin:auto}
+/* kreatywne posty: kadry tej samej wielkości co rolki, pod spodem miejsce na napis */
+.skills{margin-top:0}.kadr{position:relative;aspect-ratio:9/16;overflow:hidden;background:#0c0b0b;display:grid;place-items:center}
+.kadr:before{content:"";position:absolute;inset:-24px;background:var(--g) 50%/cover;filter:blur(18px) brightness(.55)}
+.kadr img{position:relative;display:block;width:100%}.kadr.tel{background:#4a060b}.kadr.tel:before{content:none}.kadr.tel img{width:80%;border-radius:15cqw;box-shadow:0 10px 24px #0007}
+.duo.skills figcaption{background:#0c0b0b!important}.skills .s{display:block;margin-top:4px;padding:5px 8px;border-color:#ffffff80;background:none!important;color:#fff!important;font-size:inherit}
+/* belka agencji bez zdjęcia */
+#agencje,#wlasne,#kontakt{display:block;min-height:0;padding-block:clamp(40px,64px,72px);padding-right:max(16px,calc(640px - 620px),51.2px)}#agencje:after,#wlasne:after,#kontakt:after{content:none}
+
+/* menu na całą szerokość treści, równe odstępy między napisami */
+nav{justify-content:stretch}nav a{flex:1 1 auto}
+/* zdjęcie płynnie przechodzi w bordowy gradient, na nim nazwisko i belka */
+.set1{position:relative;background:#1c0204;display:block!important;padding-bottom:clamp(16px,30.72px,32px)}
+.set1 .foto img{-webkit-mask:linear-gradient(#000 48%,#0000 100%);mask:linear-gradient(#000 48%,#0000 100%)}
+.set1:before{content:"";position:absolute;z-index:1;inset:auto 0 0;height:62%;background:linear-gradient(#4a060b00,#4a060b99 45%,#4a060b80 65%,#1c020400);pointer-events:none}
+.set1 .foto:after{content:none}.set1 .foto h1{z-index:2}
+.set1>div{position:relative;z-index:2;margin-top:0;box-shadow:0 14px 34px #0006}
+.set1 .foto{margin-bottom:-57.6px}.set1 .foto h1{bottom:calc(57.6px + 22px)}.set1>div{padding-block:26px}
+
+/* nazwisko u góry zdjęcia, obok twarzy */
+.set1 .foto h1{left:57%!important;bottom:auto!important;top:97.28px;font-size:clamp(30px,81.92px,130px)}
+/* gradient tylko w dół: zdjęcie wtapia się w białe tło strony */
+.set1{background:#fff}.set1:before{content:none}
+.set1 .foto img{-webkit-mask:linear-gradient(#000 58%,#000000d9 68%,#00000080 80%,#00000026 92%,#0000 100%);mask:linear-gradient(#000 58%,#000000d9 68%,#00000080 80%,#00000026 92%,#0000 100%)}
+.set1>div{box-shadow:0 14px 34px #4a060b33}
+.set1 .foto{margin-bottom:-108.8px}
+
+.me h2 i{font-size:.56em;line-height:1.2;margin-top:.35em}
+.set1{padding-bottom:28px}.set1>div{box-shadow:0 6px 18px -2px #4a060b33}
+/* menu: zaokrąglone, czarne po najechaniu (pion +6px wyrównuje przezroczystą ramkę) */
+nav a{border-radius:10px/16px}@media(hover:hover){nav a:hover{background-color:#000;color:#fff;background-clip:padding-box}}
+
+/* o mnie: podtytuł obok nagłówka, oba akapity jednakowe */
+.me h2 i{display:inline-block;margin:0 0 0 .35em}
+#omnie .me>div>p.lead,#omnie .me>div>p:not(.lead){font:400 20px/1.45 Manrope,sans-serif;color:var(--ink);max-width:none}
+.me .por figcaption b{font:400 21px/1.35 Poppins,sans-serif;letter-spacing:-.01em}
+/* cztery rolki z agencji w jednym rzędzie */
+.cztery .cl{grid-column:auto;display:block}.cztery .gal{grid-template-columns:minmax(0,1fr)!important}.cztery .cl small{display:block}.cztery .cl>div+div{margin-top:14px}
+
+/* 25wat: jedno wideo i dwie grafiki tej samej wysokości */
+.trzy{grid-template-columns:minmax(0,45fr) minmax(0,64fr) minmax(0,64fr)!important;gap:16px}.trzy figure+figure .new{aspect-ratio:4/5}
+
+.set1 .btn{border-radius:10px}
+.set1 .btn{font:italic 400 23px/1.1 "Cyrillic Bodoni","Bodoni Moda",serif;font-variation-settings:"opsz" 11;padding-block:0 2px}
+/* nagłówki w Manrope, wyróżnienie kursywą Bodoni */
+.sub.man{font:400 32px/1.15 Manrope,sans-serif;letter-spacing:-.025em}.sub.man i{font:italic 400 1.16em/1 "Cyrillic Bodoni","Bodoni Moda",serif;font-variation-settings:"opsz" 26;letter-spacing:-.005em}
+
+.man2{font:400 32px/1.15 Manrope,sans-serif!important;letter-spacing:-.025em}.man2 i{font:italic 400 1.16em/1 "Cyrillic Bodoni","Bodoni Moda",serif;font-variation-settings:"opsz" 26;letter-spacing:-.005em}
+.edu h3{font:400 25px/1.2 Manrope,sans-serif!important;letter-spacing:-.02em}
+
+.kit .zn{aspect-ratio:4/3;display:grid;place-items:center;background:var(--tint);margin-bottom:14px}.kit .zn img{width:auto;height:64px}.kit .zn .dji{height:88px}
+.kit .apps .lo{display:block;width:44px;height:44px;margin-bottom:16px}.kit .apps .s.lo{display:grid;aspect-ratio:auto;font-size:13px;padding:0}
+.own h2 .bi{font:italic 400 1em/1.1 "Cyrillic Bodoni","Bodoni Moda",serif;font-variation-settings:"opsz" 28}
+.ace.pf{grid-template-columns:240px minmax(0,1fr);gap:36px 56px;align-items:start}.ace.pf .prof{grid-row:span 2;aspect-ratio:9/16;display:grid;place-items:center;text-align:center;padding:16px;background:var(--tint)}
+
+
+.pfs{display:grid;grid-template-columns:240px minmax(0,1fr);gap:36px 56px;align-items:center}.pfs .prof{aspect-ratio:9/16;display:grid;place-items:center;text-align:center;padding:16px;background:var(--tint)}.pfs .sub{margin-top:0}
+
+.tiles{border-radius:16px;overflow:hidden}
+.edu .st span{display:block;font-size:20px;line-height:1.3;margin-bottom:4px}.edu .st+.st{margin-top:20px}
+.me .robie{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;font:400 18px/1.4 Manrope,sans-serif}.me .robie li{position:relative;padding-left:22px}.me .robie li:before{content:"";position:absolute;left:2px;top:.52em;width:7px;height:7px;background:var(--red);transform:rotate(45deg)}
+
+
+.kit .apps b{font:700 18px/1.3 Manrope,sans-serif;letter-spacing:0}
+.kit .sprz{grid-template-columns:repeat(8,minmax(0,1fr));gap:0 20px}.kit .sprz li{grid-column:auto;padding-bottom:0}.kit .sprz .zn,.kit .sprz .s{aspect-ratio:1}.kit .sprz .zn img{height:44px}.kit .sprz .zn .dji{height:62px}.kit .sprz b,.kit .lin b{font-size:16px;line-height:1.3}.kit .sprz span,.kit .lin span{display:block;font-size:15px;line-height:1.35}
+.lin{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0 20px}.lin>div{grid-column:span 3}.lin>div+div{grid-column:span 5}.kit .lin .apps{gap:0 20px}
+
+
+.me>h2{font-family:Manrope,sans-serif;font-weight:400;letter-spacing:-.03em;font-size:clamp(34px,52.48px,54px)}.me h2 i{font:italic 400 1em/1.1 "Cyrillic Bodoni","Bodoni Moda",serif;font-variation-settings:"opsz" 28;letter-spacing:-.005em;margin:0 0 0 .22em}
+
+.tiles{border-radius:0;overflow:visible;gap:20px!important}.tiles>div{border-radius:16px}
+
+.tiles b{font-family:Manrope,sans-serif!important;font-weight:400;letter-spacing:-.035em;font-size:clamp(30px,51.2px,54px)}
+
+.brands .themes h3{font-family:Manrope,sans-serif!important;font-weight:400;letter-spacing:-.02em}
+.edu{gap:20px!important}.edu>div{border-radius:16px!important}
+
+.brands .soon b{font-family:Manrope,sans-serif!important;font-weight:400;letter-spacing:-.02em}
+.brands .lg b{font-family:Manrope,sans-serif!important;font-weight:600;letter-spacing:-.02em}
+.edu p b{font-weight:400!important}
+.kit .fot{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;margin-bottom:14px;border-radius:0}
+.pfs .sub,.pfs .mix b,.pfs .rules b{font-family:Manrope,sans-serif!important;font-weight:400!important;letter-spacing:-.025em}.pfs .rules b{letter-spacing:-.01em}.pfs .mix b{font-size:38px}
+.kit .lin .apps{border-top:1px solid var(--line)}.kit .lin .apps li{border-top:0!important}
+
+.nw{white-space:nowrap}.own.mm1{display:block}.own.mm1 h2{font:400 clamp(28px,47.36px,48px)/1.15 Manrope,sans-serif;letter-spacing:-.03em;margin:0 0 12px;max-width:none}.own.mm1 h2 .bi{font-size:1.08em;letter-spacing:-.005em}.own.mm1 p{text-align:left;margin:0}
+#media{background:var(--ink)!important;color:#fff;border:0}#media h2,#media h2 i,#media .own p,#media .sub,#media .rules,#media .rules b{color:#fff!important}#media .own p,#media .rules p{color:#fff}
+#media .mix div:first-child{background:#fff;color:var(--ink)}#media .mix div:nth-child(2){background:#0c0b0b;color:#fff}#media .mix div:nth-child(3){background:#EEEBE1;color:var(--ink)}
+#media .prof{background:#ffffff14;border-color:#ffffff80;color:#fff}
+.me>h2{background:var(--ink);color:#fff!important;border-radius:16px;padding:.42em .55em .5em;font-size:clamp(28px,48px,48px)}.me h2 i{color:#fff!important}
+
+.edu p{position:relative;padding-left:24px}.edu p:before{content:"";position:absolute;left:2px;top:.55em;width:7px;height:7px;background:var(--red);transform:rotate(45deg)}.edu p.st:before{top:.62em}.edu>div+div p:before{background:#fff}
+.band.hook,#materialy.band{background:#fff!important}
+#media h2 i{font-size:.7em}
+.pfs .profil{display:block;width:100%;height:auto;border-radius:16px}
+#media .mix{gap:12px;background:none;border:0}#media .mix>*{border-radius:16px}
+.hk .hkv{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#0c0b0b}
+.staty{min-width:0;position:relative}.staty .tor{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:16px;background:#0b1014;aspect-ratio:9/16}.staty .tor::-webkit-scrollbar{display:none}.staty .tor img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;display:block}
+.staty .nav{position:absolute;top:100%;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:14px;font-size:14px}.staty .nav button{appearance:none;background:none;border:0;padding:0 0 6px;width:48px;height:48px;font:300 40px/1 Manrope,sans-serif;color:var(--ink);cursor:pointer}.staty .nav button:hover{color:var(--red)}.staty .nav button:focus-visible,.staty .tor:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+
+
+.hook .own h2{font-family:Manrope,sans-serif;font-weight:400;font-size:clamp(28px,48px,48px);letter-spacing:-.03em;line-height:1.1}.hook .own h2 i{font-family:"Cyrillic Bodoni","Bodoni Moda",serif;font-style:italic;font-weight:400;letter-spacing:0}
+.para{grid-template-columns:270px minmax(0,1fr)}.para .pz{grid-template-columns:minmax(0,1fr)!important}.para h3{min-height:2.5em;display:flex;align-items:flex-end}
+#az{grid-template-columns:repeat(2,minmax(0,1fr))}
+#az{grid-template-columns:minmax(0,1fr)}
+.end dl dd{font-family:Manrope,sans-serif!important;font-weight:400;letter-spacing:-.02em}
+#kontakt{background:#0c0b0b!important;border-top:20px solid #fff}#kontakt h2,#kontakt h2 i{color:#fff!important}
+.hook .own h2 small{font:inherit;font-size:.62em;letter-spacing:-.02em}
+.hook .own h2 small{display:inline;color:inherit;margin:0}
+.popis{max-width:44em;margin:0 0 24px}.posty{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px}.posty figure{margin:0}.posty img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:16px}.posty figcaption{padding-top:12px;font-size:15px;line-height:1.45}.posty b{display:block;font-weight:600}
+
+#materialy .posty figure{margin:0!important;padding:0!important;width:auto;min-width:0;background:none}#materialy .posty figcaption{padding:12px 0 0;margin:0;background:none!important}
+.posty{gap:20px}
+.para figcaption b{font:600 16px/1.35 Manrope,sans-serif!important;letter-spacing:-.02em}
+.cls.piec{grid-template-columns:repeat(5,minmax(0,1fr))}.piec .cl b{font-size:22px}.piec a.new{color:inherit;text-align:center;padding:16px;text-underline-offset:4px}
+
+/* rolki z agencji: jak „Moje filmy i projekty” */
+.duo.praca{margin-top:20px}.praca .row figure{border-radius:16px;overflow:hidden}
+.ig{display:grid;place-items:center;aspect-ratio:9/16;padding:16px;text-align:center;background:#d9d8d6;color:#0c0b0b;font-size:15px;line-height:1.45;text-decoration:none;border-radius:16px 16px 0 0;transition:background .25s,color .25s}
+.ig span{text-decoration:underline;text-underline-offset:4px}
+.ig:active,.ig.klik{background:var(--ink);color:#fff}.ig:focus-visible{outline:2px solid var(--red);outline-offset:-6px}
+.wejscie .themes h3,.wejscie .lg,.wejscie .wall>img{opacity:0;translate:0 14px;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.7,.2,1)}
+.wejscie .themes h3.jest,.wejscie .lg.jest,.wejscie .wall>img.jest{opacity:1;translate:none}
+@media print{.wejscie .themes h3,.wejscie .lg,.wejscie .wall>img{opacity:1;translate:none}}
+.jobs .jt ul{list-style:none;padding:0}.jobs .jt li{position:relative;padding-left:22px}.jobs .jt li:before{content:"";position:absolute;left:2px;top:.6em;width:7px;height:7px;background:var(--red);transform:rotate(45deg)}
+/* 25wat: rolka i dwie grafiki tej samej wysokości */
+.duo.praca .row.wat{grid-template-columns:minmax(0,45fr) minmax(0,64fr) minmax(0,64fr)}
+.wat img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+
+
+html{overflow-y:scroll;-webkit-text-size-adjust:100%;text-size-adjust:100%}body{width:1280px}
+</style><script>
+// Ten sam układ na każdym ekranie: strona ma zawsze 1280 px i skaluje się do szerokości okna
+(()=>{const r=document.documentElement;let w=0;const f=()=>{if(innerWidth===w)return;w=innerWidth;r.style.zoom=1;r.style.zoom=r.clientWidth/1280};
+f();addEventListener('resize',f);addEventListener('DOMContentLoaded',()=>{w=0;f()})})();
+</script></head><body>
+<header>
+<nav aria-label="Główna"><a href="#omnie">O mnie</a><a href="#media">Moje media</a><a href="#wlasne">Na własną rękę</a><a href="#agencje">W agencjach</a><a href="#kontakt">Kontakt</a></nav>
+<div class="set1"><figure class="foto"><img src="img/plan.jpg" alt="Anna Sychla przy kamerze na planie"><h1>Anna <i>Sychla</i></h1></figure><div><p class="lead">Pomagam markom komunikować się tak, żeby odbiorcy chcieli słuchać i wracać po więcej.</p><a class="btn" href="#materialy">Zobacz materiały</a></div></div>
+</header>
+<main>
+<section class="band" id="omnie"><div class="me"><h2>O mnie <i>Content to moja pasja</i></h2><figure class="por"><img src="img/anna.jpg" alt="Anna Sychla"><figcaption><b>Anna Sychla</b>Content creator, social media, branding</figcaption></figure><div><p class="lead">Najbardziej lubię moment, w którym trend, inspiracja i coś zauważonego po drodze układają się w jedną spójną całość. W nagraniu i montażu pokazuję perspektywę, bo kąt albo światło potrafią zmienić całą historię.</p>
+<p>W social mediach działam od 2023 roku. Zaczynałam od rolek, montażu i prowadzenia profili Starosty Powiatu Trzebnickiego. Potem przyszły staże i pełna obsługa lokalnych restauracji, a w agencji praca na wyższym poziomie: od scenariusza i dnia nagraniowego po publikację i analizę wyników.</p><ul class="robie"><li>Strategia</li><li>Przetargi</li><li>Pomysły contentowe</li><li>Nagrania</li><li>Montaż</li><li>Kontakt z klientem</li></ul>
+</div></div>
+<div class="tiles"><div><small>Doświadczenie</small><b>3 lata</b>w social mediach, wideo, brandingu i grafice</div><div><small>Nagrania za granicą</small><b>4 kraje</b>Hiszpania, Włochy, Norwegia, Belgia</div><div><small>Język</small><b>Angielski</b>studia i projekty międzynarodowe</div></div><h3 class="sub man">Doświadczenie w <i>branży kreatywnej</i></h3><ol class="path"><li><small>2023</small><b>Starosta Powiatu Trzebnickiego</b>Rolki, montaż i prowadzenie profili</li><li><small>2024 – 2025</small><b>Uniwersytet SWPS</b>TikTok Team, Social Media Team i Marketing Team</li><li><small>2024</small><b>Publicon i W Korea</b>Staże: wideo, grafika, branding i DTP</li><li><small>2024 – 2025</small><b>YemSushi i YemRamen</b>Brand Manager</li><li><small>2025</small><b>Dandycore</b>Brand &amp; Influencer Assistant</li><li><small>2025 – 2026</small><b>Precious Content</b>Junior Social Media Specialist</li><li><small>2026 – obecnie</small><b>25wat</b>Content Creator</li></ol><h3 class="sub man">Edukacja i certyfikaty</h3><div class="edu"><div><h3>Edukacja</h3><p class="st"><span>Licencjat</span>Branding, reklama, PR<br>Uniwersytet SWPS, 2025</p><p class="st"><span>Magister</span>Communication Management, w całości po angielsku<br>Uniwersytet Wrocławski, planowane ukończenie w 2027</p></div><div><h3>Certyfikaty</h3><p><b>RiseWave Marketing Ideathon</b>, wyzwanie z kampanią dla LOTTE Wedel</p><p><b>AI w marketingu, sprzedaży i biznesie</b>, Tigers United X</p><p><b>Marketing Management Principles</b>, Coca-Cola</p><p><b>Project Management Principles</b>, Project Management Institute</p><p><b>Kurs filmowy i warsztaty filmowe</b></p></div></div><div class="kit"><h3 class="man2"><i>Sprzęt,</i> na którym pracuję</h3><ul class="sprz"><li><img class="fot" src="img/sprzet-iphone.jpg" alt="" loading="lazy" width="460" height="460"><b>iPhone 18 Pro</b><span>Apple</span></li><li><img class="fot" src="img/sprzet-gimbal.jpg" alt="" loading="lazy" width="460" height="460"><b>Gimbal</b><span>DJI</span></li><li><img class="fot" src="img/sprzet-dron.jpg" alt="" loading="lazy" width="460" height="460"><b>Dron Neo 3</b><span>DJI</span></li><li><img class="fot" src="img/sprzet-pocket.jpg" alt="" loading="lazy" width="460" height="460"><b>Osmo Pocket 3</b><span>DJI</span></li><li><img class="fot" src="img/sprzet-mikrofony.jpg" alt="" loading="lazy" width="460" height="460"><b>Mikrofony</b><span>DJI</span></li><li><img class="fot" src="img/sprzet-lampa.jpg" alt="" loading="lazy" width="460" height="460"><b>Lampa</b><span>Ulanzi</span></li><li><img class="fot" src="img/sprzet-blenda.jpg" alt="" loading="lazy" width="460" height="460"><b>Blenda fotograficzna</b><span>Światło</span></li><li><img class="fot" src="img/sprzet-statyw.jpg" alt="" loading="lazy" width="460" height="460"><b>3 statywy</b><span>Stabilne kadry</span></li></ul><div class="lin"><div><h3 class="soft man2">Programy i licencje</h3><ul class="apps p3"><li><img class="lo" src="img/app-capcut.svg" alt="" width="44" height="44"><b>CapCut Pro</b><span>Montaż</span></li><li><img class="lo" src="img/app-canva.svg" alt="" width="44" height="44"><b>Canva Pro</b><span>Grafika i prezentacje</span></li><li><img class="lo" src="img/app-artlist.svg" alt="" width="44" height="44"><b>Artlist</b><span>Licencja na muzykę i dźwięki</span></li></ul></div><div><h3 class="soft man2">AI</h3><ul class="apps p5"><li><img class="lo" src="img/app-claude.svg" alt="" width="44" height="44"><b>Claude</b><span>Asystent AI</span></li><li><img class="lo" src="img/app-chatgpt.svg" alt="" width="44" height="44"><b>ChatGPT</b><span>Asystent AI</span></li><li><img class="lo" src="img/app-gemini.svg" alt="" width="44" height="44"><b>Gemini</b><span>Asystent AI</span></li><li><img class="lo" src="img/app-magnific.svg" alt="" width="44" height="44"><b>Magnific</b><span>Obrazy z AI</span></li><li><img class="lo" src="img/app-elevenlabs.svg" alt="" width="44" height="44"><b>ElevenLabs</b><span>Głos i lektor z AI</span></li></ul></div></div></div></section>
+<section class="band" id="media"><div class="own mm1"><h2>Moje media <span>–</span> <span class="nw">@annasychla</span> <span>|</span> <i class="bi nw">The Ace Card</i></h2><p>Mój Instagram i TikTok. Wszystko robię tu sama.</p></div>
+<div class="pfs"><img class="profil" src="img/profil-ig-2.jpg" width="720" height="1395" loading="lazy" alt="Profil @annasychla na Instagramie: The Ace Card, 542 obserwatorów"><div><h3 class="sub">Mam gotową strategię</h3><div class="mix" role="img" aria-label="Proporcje treści: 60% kompetencje, 25% życie twórcy i humor, 15% mindset"><div style="flex:60"><b>60%</b>kompetencje</div><div style="flex:25"><b>25%</b>życie twórcy i humor</div><div style="flex:15"><b>15%</b>mindset</div></div>
+<div class="rules"><p><b>Pokazuję, nie opowiadam.</b>Zamiast pisać, że mam oko do detali, pokazuję to kadrem.</p><p><b>Jeden atut, jeden materiał.</b>Każda rolka ma jedno zadanie.</p><p><b>Co miesiąc przegląd.</b>Sprawdzam, co działa, co zostaje, a co wycinam.</p></div></div></div>
+</section>
+<section class="band hook"><div class="own"><h2><i>Mocny hook</i> <small>na moim profilu</small></h2><p>Własny film i dane prosto ze statystyk.</p></div><div class="hk"><video class="hkv" src="video/hook-black-friday.mp4" poster="img/hook-black-friday.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="Rolka: Spóźniłam się na samolot przez Black Friday"></video><div><p class="lead">O tym, czy ktoś zostanie, decydują pierwsze sekundy. Znam techniki mocnego hooka i wiem, jak potem zainteresować widza i pociągnąć go dalej w historii. Bawię się tym na własnych filmach, bo content to dla mnie fun.</p><dl><div><dt>Technika hooka w tym filmie</dt><dd>Zaskakujące wyznanie: zbliżenie na twarz, napis „przypał” i zdanie „Spóźniłam się na samolot przez Black Friday”. Do tego publikacja dokładnie w Black Friday.</dd></div></dl><dl class="nums"><div><dt>Wyświetlenia</dt><dd>1629</dd></div><div><dt>Średni czas oglądania</dt><dd>15 s z 26 s</dd></div><div><dt>Polubienia</dt><dd>61</dd></div><div><dt>Komentarze</dt><dd>14</dd></div></dl></div><div class="staty" role="group" aria-label="Statystyki rolki"><div class="tor" tabindex="0"><img src="img/stat-1.jpg" width="720" height="1280" alt="Podsumowanie rolki: 1629 wyświetleń, 721 widzów, średni czas oglądania 15 s, 61 polubień, 14 komentarzy"><img src="img/stat-2.jpg" width="720" height="1280" alt="Wyświetlenia w czasie i wskaźniki wpływające na zasięg"><img src="img/stat-3.jpg" width="720" height="1280" alt="Wskaźniki zapisań, repostów i komentarzy oraz wykres oglądania"><img src="img/stat-4.jpg" width="720" height="1280" alt="Wykres oglądania i główne źródła wyświetleń: Aktualności 50,4%, Relacje 21,3%, Karta Rolki 17,1%"></div><div class="nav"><button type="button" data-d="-1" aria-label="Poprzednie statystyki">‹</button><span aria-live="polite">1 / 4</span><button type="button" data-d="1" aria-label="Następne statystyki">›</button></div></div></div></section>
+<div class="bar k" id="wlasne"><h2>Marki, z którymi współpracowałam <i>na własną rękę</i></h2></div>
+<section class="band brands"><div class="themes"><div><h3>Gastronomia</h3><div class="wall"><img src="img/logo-pizzahut.png" alt="Pizza Hut" width="150" height="33"><img src="img/logo-gloria.png" alt="Gloria Osteria Milano" width="98" height="65"><img src="img/logo-sebastian.png" alt="Sebastian Milano" width="111" height="58"><img src="img/logo-princi.png" alt="Princi" width="121" height="53"><img src="img/logo-gelsomina.png" alt="Gelsomina" width="150" height="41"><img src="img/logo-helen.png" alt="Helen Cafe" width="112" height="57"><img src="img/logo-yemsushi.png" alt="YemSushi" width="150" height="33"><img src="img/logo-yemramen.png" alt="YemRamen" width="150" height="33"><img src="img/logo-doppio.png" alt="Doppio" width="150" height="27"><img src="img/logo-sip.png" alt="Sip Happens" width="116" height="55"></div></div><div><h3>Hotele i podróże</h3><div class="wall"><img src="img/logo-cooksclub-2.png" alt="Hotel Cook’s Club" width="84" height="84"><img src="img/logo-wilcza.png" alt="Wilcza for/rest" width="91" height="70"><img src="img/logo-finnair.png" alt="Finnair" width="150" height="16"><img src="img/logo-wroclawairport.png" alt="Wrocław Airport" width="92" height="69"></div></div><div><h3>Wydarzenia i media</h3><div class="wall"><img src="img/logo-masterchef.png" alt="MasterChef" width="71" height="74"><img src="img/logo-impact.png" alt="Impact’25" width="150" height="32"><img src="img/logo-polandrock.png" alt="Pol’and’Rock 30" width="90" height="71"><img src="img/logo-tedx.png" alt="TEDx University SWPS" width="150" height="15"></div></div><div><h3>Biznes i edukacja</h3><div class="wall"><img src="img/logo-orlen.png" alt="Orlen" width="94" height="68"><img src="img/logo-santander.png" alt="Fundacja Santander" width="141" height="45"><img src="img/logo-swps.png" alt="Uniwersytet SWPS" width="134" height="48"></div></div><div><h3>Moda, sport i kultura</h3><div class="wall"><img src="img/logo-dandycore.png" alt="Dandycore" width="74" height="74"><img src="img/logo-prime.png" alt="Prime Boxing Academy" width="98" height="65"><img src="img/logo-wkorea.png" alt="W Korea" width="106" height="61"></div></div></div><div class="soon"><p><small>Umówione na styczeń 2027</small><b>Nagrania dla branży beauty</b></p><p><b>Beauty Care Clinic</b>Ligota Piękna</p><p><b>Klaabeauty</b>Oborniki Śląskie</p></div></section>
+<section class="band set" id="materialy" style="background:#fff"><div class="own"><h2>Moje filmy i projekty</h2><p>Nagrania i montaż</p></div><div class="duo"><div class="row" data-set="rolki"></div></div><div class="para"><div><h3>Nagrania dla native speakera angielskiego</h3><div class="row pz be"><figure><video src="video/native-dave.mp4" poster="img/native-dave.jpg" controls playsinline preload="none" aria-label="Rolka dla native speakera angielskiego, prowadzi Dave"></video><figcaption style="background:#0c0b0b"><b>Lekcje dla młodzieży</b>Belgia</figcaption></figure></div></div><div><h3>Książka o macochach: mój projekt od A do Z</h3><div class="book"><div><p>Strategia, scenariusze, nagrania i cała komunikacja promocji na premierę w Wielkiej Brytanii.</p><p>Temat był dla mnie ważny społecznie. Chciałam, żeby odbiorcy poczuli tę historię jako swoją, a rozmowa o książce nie skończyła się w dniu premiery. Dlatego powstały też cytaty i teksty do przemyślenia.</p><p>Po zdjęcia poleciałam sama do Norwegii, do ludzi, których wcześniej nie znałam.</p></div><div class="row" data-set="book"></div></div></div></div>
+<h3>Posty</h3><p class="popis">Posty dla restauracji YemSushi i YemRamen w Trzebnicy, z czasu, kiedy prowadziłam te marki. W każdym jedzenie gra rolę czegoś, co wszyscy znają.</p><div class="posty"><figure><img src="img/yem-swiatla.jpg" alt="Post YemRamen: Ramen zamiast zielonego światła" width="600" height="600" loading="lazy"></figure><figure><img src="img/yem-hohoho.jpg" alt="Post YemRamen: Świąteczne „ho ho ho” z misek ramenu" width="600" height="600" loading="lazy"></figure><figure><img src="img/yem-globus.jpg" alt="Post YemSushi: Globus z rolki sushi" width="600" height="600" loading="lazy"></figure><figure><img src="img/yem-omg.jpg" alt="Post YemSushi: Rolka zamiast litery w „OMG”" width="600" height="600" loading="lazy"></figure><figure><img src="img/yem-auto.jpg" alt="Post YemRamen: Miski ramenu jako koła auta" width="600" height="600" loading="lazy"></figure><figure><img src="img/yem-labirynt.jpg" alt="Post YemRamen: Labirynt z ramenem w środku" width="600" height="600" loading="lazy"></figure><figure><img src="img/yem-weekend.jpg" alt="Post YemSushi: Pasek ładowania weekendu z sushi" width="600" height="600" loading="lazy"></figure><figure><img src="img/yem-sluchawki.jpg" alt="Post YemSushi: Słuchawki z łososia i ryżu" width="600" height="600" loading="lazy"></figure></div></section>
+<div class="bar k" id="agencje"><h2>Marki, przy których pracowałam <i>w agencjach</i></h2></div>
+<section class="band brands"><div class="own"><h2>Klienci</h2></div><div class="themes"><div><h3><img src="img/logo-precious.png" alt="" width="112" height="112">Precious Content</h3><div class="wall"><div class="lg"><span><img src="img/logo-cordia.png" alt="Cordia" width="150" height="27"></span><small>Deweloper</small></div><div class="lg"><span><img src="img/logo-azot.png" alt="Azot Concept" width="117" height="55"></span><small>Deweloper</small></div><div class="lg"><span><img src="img/logo-kosciuszko.png" alt="Apartamenty Kościuszko" width="121" height="53"></span><small>Deweloper</small></div><div class="lg"><span><img src="img/logo-artofwedding.png" alt="Art of Wedding" width="104" height="61"></span><small>Śluby</small></div><div class="lg"><span><img src="img/logo-bodzio.png" alt="Bodzio" width="150" height="25"></span><small>Meble</small></div><div class="lg"><span><img src="img/logo-nextbase.png" alt="Nextbase" width="150" height="19"></span><small>Motoryzacja</small></div><div class="lg"><span><img src="img/logo-salestube.png" alt="Salestube" width="150" height="16"></span><small>Marketing i technologie</small></div><div class="lg"><span><img src="img/logo-ploom.png" alt="Ploom" width="104" height="64"></span><small>Podgrzewacze tytoniu</small></div><div class="lg"><span><img src="img/logo-decathlon.png" alt="Decathlon" width="150" height="23"></span><small>Sport</small></div><div class="lg"><span><img src="img/logo-janina.png" alt="Janina Daily, Janina Bąk" width="118" height="54"></span><small>Janina Bąk, nauka</small></div><div class="lg"><span><img src="img/logo-kosmiczneranczo.png" alt="Kosmiczne Ranczo" width="82" height="66"></span><small>Rodzinny park nauki i atrakcji</small></div><div class="lg"><span><img src="img/logo-sidorowska.png" alt="Monika Sidorowska, hipnoza i hipnoterapia" width="114" height="56"></span><small>Hipnoterapia</small></div><div class="lg"><span><b>Art Melody</b></span><small>Muzyka, zespół muzyczny</small></div><div class="lg"><span><b>Spółkowy Prawnik</b></span><small>Prawo, prawnik</small></div><div class="lg"><span><b>Kuba Szpiech</b></span><small>Medycyna, ginekolog</small></div></div></div><div><h3><img src="img/logo-25wat.png" alt="" width="132" height="26">25wat</h3><div class="wall"><div class="lg"><span><img src="img/logo-myport.png" alt="MyPort Apartamenty Darłówko" width="150" height="39"></span><small>Nieruchomości</small></div><div class="lg"><span><img src="img/logo-mogilska31.png" alt="Mogilska 31" width="150" height="55"></span><small>Nieruchomości</small></div><div class="lg"><span><img src="img/logo-qwolnosci.png" alt="Qwolności" width="150" height="41"></span><small>Psychoterapia</small></div><div class="lg"><span><img src="img/logo-kukula.png" alt="Kukuła Healthy Food" width="111" height="58"></span><small>Catering</small></div><div class="lg"><span><img src="img/logo-lukasiuk.png" alt="Łukasiuk" width="150" height="17"></span><small>Hale namiotowe</small></div></div></div></div></section>
+<section class="band" style="background:#fff"><div class="own"><h2>Moje prace z agencji</h2></div><div class="jobs"><article><div class="jt"><div><h3>Precious Content</h3><p>Junior Social Media Specialist, 2025 – 2026</p></div><dl><div><dt>Po mojej stronie</dt><dd><ul><li>strategie i udział w przetargach dla nowych klientów</li><li>pomysły contentowe, scenariusze i harmonogramy publikacji</li><li>nagrania wideo i foto oraz koordynacja planów nagraniowych</li><li>montaż, dobór muzyki, efekty dźwiękowe, color grading, narzędzia AI</li><li>publikacja, bieżący kontakt z klientami, analiza statystyk</li></ul></dd></div></dl></div><h4>Moje prace</h4><div class="duo praca"><div class="row"><figure><video src="video/aow1.mp4" poster="img/aow1.jpg" controls playsinline preload="none" aria-label="Rolka Art of Wedding: dekoracje sali weselnej"></video><figcaption><b>Art of Wedding</b>Montaż i color grading<span class="kat">Kategoria: ślub</span></figcaption></figure><figure><video src="video/aow2.mp4" poster="img/aow2.jpg" controls playsinline preload="none" aria-label="Rolka Art of Wedding: detale dekoracji ślubnej"></video><figcaption><b>Art of Wedding</b>Montaż i color grading<span class="kat">Kategoria: ślub</span></figcaption></figure><figure><video src="video/decathlon.mp4" poster="img/decathlon.jpg" controls playsinline preload="none" aria-label="Rolka Decathlon: zimowe stroje sportowe"></video><figcaption><b>Decathlon</b>Montaż<span class="kat">Kategoria: sport</span></figcaption></figure><figure><video src="video/szpiech.mp4" poster="img/szpiech.jpg" controls playsinline preload="none" aria-label="Rolka Kuby Szpiecha: jak zadbać o kobietę w ciąży"></video><figcaption><b>Kuba Szpiech</b>Montaż<span class="kat">Kategoria: medycyna, ginekolog</span></figcaption></figure><figure><a class="ig" href="https://www.instagram.com/reel/DbVhIVSwwp9/" target="_blank" rel="noopener"><span>Zobacz rolkę na Instagramie</span></a><figcaption><b>Cordia</b>Montaż i color grading<span class="kat">Kategoria: deweloper</span></figcaption></figure></div></div><p class="mm">Więcej filmów chętnie prześlę mailem: <a href="mailto:anna.sychla11@gmail.com">anna.sychla11@gmail.com</a></p></article><article><div class="jt"><div><h3>25wat</h3><p>Content Creator, od 2026</p></div><dl><div><dt>Po mojej stronie</dt><dd><ul><li>pisanie strategii marketingowych, koncepcje kreatywne i elementy brandingu</li><li>pomysły contentowe, copywriting, grafiki, scenariusze i harmonogramy publikacji</li><li>prowadzenie profili marek w social mediach oraz dbanie o spójność wizerunku i komunikacji</li><li>koordynacja i realizacja foto-video oraz udział w sesjach i nagraniach</li><li>moderacja, publikacja treści, bieżący kontakt z klientami i koordynacja projektów</li></ul></dd></div></dl></div><h4>Wideo i grafika</h4><div class="duo praca"><div class="row wat"><figure><video src="video/qwolnosci.mp4" poster="img/qwolnosci.jpg" controls playsinline preload="none" aria-label="Rolka Qwolności: rozmowa o alkoholu w ośrodku terapii uzależnień"></video><figcaption><b>Qwolności</b>Rolka<span class="kat">Kategoria: terapia uzależnień</span></figcaption></figure><figure><img src="img/kukula-barszcz.jpg" alt="Grafika Kukuła Healthy Food: Barszcz z uszkami czy z krokietem" width="900" height="1125"><figcaption><b>Kukuła Healthy Food</b>Grafika<span class="kat">Kategoria: catering</span></figcaption></figure><figure><img src="img/mogilska-legowisko.jpg" alt="Grafika Mogilska 31: Jakie jest najlepsze miejsce na legowisko w mieszkaniu?" width="900" height="1125"><figcaption><b>Mogilska 31</b>Grafika<span class="kat">Kategoria: deweloper</span></figcaption></figure></div></div><p class="mm">Więcej prac chętnie prześlę mailem: <a href="mailto:anna.sychla11@gmail.com">anna.sychla11@gmail.com</a></p></article></div></section>
+<div class="bar w" id="kontakt"><h2>Zostańmy w kontakcie</h2></div>
+<section class="end"><div><dl><div><dt>E-mail</dt><dd>anna.sychla11@gmail.com</dd></div><div><dt>Telefon</dt><dd>605 635 931</dd></div><div><dt>Instagram</dt><dd>@annasychla</dd></div><div><dt>LinkedIn</dt><dd>Anna Sychla</dd></div></dl></div><svg viewBox="-330 -470 700 700" id="ec" aria-hidden="true"></svg></section>
+</main><dialog id="client" aria-labelledby="cn"><div class="in"><button class="back" type="button">Wróć do portfolio</button><h2 id="cn"></h2><p id="cd"></p><div class="films" id="cf"></div></div></dialog><footer>Anna Sychla, social media i wideo</footer>
+<script src="art.js"></script><script>{
+const $=i=>document.getElementById(i);
+const K={pizzahut:"#0c0b0b",cooks:"#333838",gloria:"#682303",ksiazka1:"#566242",ksiazka2:"#3c262e",helsinki:"#3f4e5d",kimchi:"#4f312d",swps1:"#453936",swps2:"#6f6342",swps3:"#882d36",swps4:"#413d49"}; // kolor belki pod kadrem
+// Filmy: tytuł, opis, plik, poziomy kadr, kategoria
+const V={swps:[["POV z biblioteki","Przed maturą","swps1"],["Techniki relaksacyjne","Poradnik","swps2"],["Wystawa plakatu","Relacja","swps3"],["Wydarzenie na uczelni","Relacja","swps4"]],
+rolki:[["Hotel Cook\u2019s Club","Palma Beach","cooks",0,"hotel"],["Gloria Osteria","Mediolan","gloria",0,"restauracja"],
+["Pizza Hut","Produkt sezonowy","pizzahut",0,"jedzenie"], // miejsce na rolkę: wpisz nazwę pliku w trzecie pole
+["Połączenie Wrocław\u2013Helsinki","Finnair i Wrocław Airport","helsinki",0,"wydarzenie"],["Kpop Kimchi Festival","Relacja z festiwalu","kimchi",0,"wydarzenie"]],
+book:[["Stare miasto","Norwegia","ksiazka1",1],["Lektura nad wodą","Norwegia","ksiazka2",1]]};
+document.querySelectorAll("[data-set]").forEach(e=>{e.innerHTML=V[e.dataset.set].map(v=>`<figure class="${v[3]?"wide":""}">${v[2]?`<video src="video/${v[2]}.mp4" poster="img/${v[2]}.jpg" controls playsinline preload="none" aria-label="${v[0]}, ${v[1]}"></video>`:`<div class="s new">Tu wejdzie rolka</div>`}<figcaption style="background:${K[v[2]]}"><b>${v[0]}</b>${v[1]}${v[4]?`<span class="kat">Kategoria: ${v[4]}</span>`:""}</figcaption></figure>`).join("")});
+addEventListener("play",e=>document.querySelectorAll("video").forEach(v=>v!==e.target&&v.pause()),true);
+// Podstrony klientów. Film: ["tytuł","wyświetlenia","plik z folderu video"]
+const FILMS={"Azot Concept":[],"Art of Wedding":[],"Cordia":[],"Spółkowy Prawnik":[],"Kuba Szpiech":[],"Mesta, MyPort, Mogilska 31":[],"Qwolności":[],"Kukuła Catering":[],"Łukasiuk":[]};
+const D=$("client");
+document.querySelectorAll(".ag button").forEach(b=>b.addEventListener("click",()=>{const n=b.querySelector("b").textContent,f=FILMS[n];
+$("cn").textContent=n;$("cd").textContent=b.querySelector("small").textContent+". "+b.querySelector("span").textContent;
+$("cf").innerHTML=f.length?f.map(v=>`<figure><video src="video/${v[2]}.mp4" poster="img/${v[2]}.jpg" controls playsinline preload="none" aria-label="${v[0]}"></video><figcaption><b>${v[0]}</b>Wyświetlenia: ${v[1]}</figcaption></figure>`).join(""):'<figure><div class="s new">Tu wejdzie praca</div><figcaption><b>Tytuł</b>Wyświetlenia: do uzupełnienia</figcaption></figure>'.repeat(4);
+D.showModal();D.scrollTop=0}));
+D.querySelector(".back").addEventListener("click",()=>D.close());
+D.addEventListener("close",()=>D.querySelectorAll("video").forEach(v=>v.pause()));
+addEventListener("play",e=>e.target.classList.add("gra"),true); // film w kolorze po włączeniu
+document.querySelector(".ig").addEventListener("click",e=>e.currentTarget.classList.add("klik"));
+$("ec").innerHTML=back(60,40,-9,.8)+card(10,60,5,.8);
+}
+</script><script>
+(()=>{const r=document.querySelector('.staty'),t=r.querySelector('.tor'),n=t.children.length,l=r.querySelector('.nav span');let i=0,last=0;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const go=d=>{i=(i+d+n)%n;last=Date.now();t.scrollTo({left:i*t.clientWidth,behavior:calm?'auto':'smooth'});l.textContent=(i+1)+' / '+n};
+r.querySelectorAll('button').forEach(b=>{const d=+b.dataset.d;
+b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')go(d)});
+b.addEventListener('click',()=>{if(Date.now()-last>450)go(d)})});
+t.addEventListener('scrollend',()=>{i=Math.round(t.scrollLeft/t.clientWidth);l.textContent=(i+1)+' / '+n});
+addEventListener('resize',()=>t.scrollTo({left:i*t.clientWidth,behavior:'instant'}));})();
+</script>
+<script>
+// Loga klientów: łagodne wejście, gdy całe logo jest już na ekranie
+(()=>{const sek=document.querySelectorAll('.bar + .brands');
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+sek.forEach(e=>e.classList.add('wejscie'));const l=document.querySelectorAll('.wejscie .themes h3,.wejscie .lg,.wejscie .wall>img');
+const io=new IntersectionObserver(es=>{es.filter(e=>e.isIntersecting).forEach((e,i)=>{const t=e.target,m=t.matches('img')?t:t.querySelector('img');io.unobserve(t);
+const on=()=>{t.style.transitionDelay=Math.min(i,7)*70+'ms';t.classList.add('jest')};
+m&&!m.complete?(m.onload=m.onerror=on):on()})},{threshold:.85});
+l.forEach(e=>io.observe(e))})();
+</script></body></html>
